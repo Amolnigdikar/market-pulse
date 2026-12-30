@@ -289,11 +289,11 @@
   "meta": {
     "asOf": null,
     "source": "NSE (FII/DII) + AMFI (fund NAVs); stock watchlist & sector/stock-wise breakdown still sample",
-    "lastRunAt": "2026-12-29T19:00:25.452Z",
+    "lastRunAt": "2026-12-30T23:19:03.906Z",
     "lastRunStatus": {
       "fiiDiiUpdated": false,
       "navUpdated": false,
-      "fiiDiiError": "No cookies returned from NSE homepage (status 403). Body snippet: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;nseindia&#46;com&#47;\" on this server.<P>\nReference&#32;&#35;18&#46;8a6bdc17&#46;1798570822&#46;34f528a6\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;ne",
+      "fiiDiiError": "No cookies returned from NSE homepage (status 403). Body snippet: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;nseindia&#46;com&#47;\" on this server.<P>\nReference&#32;&#35;18&#46;56deda17&#46;1798672740&#46;136f3fda\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;ne",
       "navError": null
     }
   }
